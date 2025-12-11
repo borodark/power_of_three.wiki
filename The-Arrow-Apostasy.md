@@ -155,44 +155,7 @@ This compromise between perfection and pragmatism is the essence of production s
 
 ---
 
-## Chapter VI: The Asynchronous Epiphany
-
-### Wherein Parallelism Saves the Day
-
-The test suite had another limitation: synchronous execution. Each test ran one after another, blocking on database queries that involved network round-trips to cubesqld, which itself was making HTTP requests to the Cube.js API. The total test time: a glacial 6+ seconds.
-
-ExUnit, Elixir's test framework, supports asynchronous test execution through a simple declaration:
-
-```elixir
-use ExUnit.Case, async: true
-```
-
-But async tests require careful resource management. Tests must be truly independent—no shared state, no race conditions, no database pollution from one test affecting another.
-
-The existing test setup, fortuitously, was already async-ready:
-
-```elixir
-setup do
-  db = start_supervised!({Adbc.Database, driver: @cube_driver_path, ...})
-  conn = start_supervised!({Connection, database: db})
-  %{db: db, conn: conn}
-end
-```
-
-The `start_supervised!` macro creates a new supervision tree per test. Each test gets its own Database process, its own Connection process, fully isolated from other tests. When the test completes, the supervisor automatically cleans up all resources.
-
-Changing `async: false` to `async: true` dropped test execution time from 6 seconds to 1.5 seconds, with tests running across multiple CPU cores in true parallel fashion. The test output confirmed the transformation:
-
-```
-Before: Finished in 6.0 seconds (0.00s async, 6.0s sync)
-After:  Finished in 1.5 seconds (1.5s async, 0.00s sync)
-```
-
-This was the technical equivalent of stumbling upon a $20 bill in an old coat pocket: a substantial win for almost no effort, made possible by good architectural choices made earlier.
-
----
-
-## Chapter VII: The Architecture Achieved
+## Chapter VI: The Architecture Achieved
 
 ### A Technical Denouement
 
@@ -242,7 +205,7 @@ And the response flows back up through the same layers, arriving as an Arrow-for
 
 ---
 
-## Chapter VIII: The Iteration Doctrine
+## Chapter VII: The Iteration Doctrine
 
 ### Or, How to Actually Build This Thing
 
