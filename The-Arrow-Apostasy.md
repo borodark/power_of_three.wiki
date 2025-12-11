@@ -2,7 +2,7 @@
 
 ---
 
-It's the first reflection on the two forking activities with one goal in mind: [https://github.com/borodark/power_of_three](_Integrating Cube with Elixir_).
+It's the first reflection on the two forking activities with one goal in mind: [_Integrating Cube with Elixir_](https://github.com/borodark/power_of_three).
  - https://github.com/borodark/adbc/
  - https://github.com/borodark/cube/
 
