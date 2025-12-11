@@ -10,9 +10,9 @@ It's the first reflection on the two forking activities with one goal in mind: [
 
 One learns rather quickly in the practice of software engineering that the most pernicious enemy is not ignorance—which can at least be cured through reading and experimentation—but rather the comfortable certainty that one's existing tools are sufficient. It is this complacency, this intellectual sclerosis, that leads otherwise competent practitioners to accept without question that database connectivity must forever remain shackled to the archaic tyranny of the PostgreSQL wire protocol.
 
-The story I am about to relate concerns a rebellion against this very orthodoxy. It is a tale of technical apostasy: the construction of an ADBC (Arrow Database Connectivity) driver for Cube.js, a semantic layer that was never meant to speak the Arrow Native protocol. Like all proper heresies, it began not with a grand manifesto but with a simple, almost embarrassingly mundane question: "Why can't we make this work?"
+The story I am about to relate concerns a rebellion against this very orthodoxy. It is a tale of technical apostasy: the construction of an ADBC (Arrow Database Connectivity) driver for Cube.js, a semantic layer that was never meant to speak the Arrow Native protocol. Like all proper heresies, it began not with a grand manifesto but with a simple, almost embarrassingly mundane question: _ Pourquoi pas?_ - can be loosely translated from Normans French as: "Why can't we make this work?"
 
-What followed was a journey through the lower circles of systems programming hell—C++ compilation nightmares, FlatBuffer schema parsing, memory corruption demons, and the peculiar masochism that is debugging segmentation faults. But it was also, in its way, a coming-of-age story: the maturation from naive optimism through bitter disillusionment to hard-won competence.
+What followed was a journey through the lower circles of systems programming hell — C++ compilation nightmares, `FlatBuffer` schema parsing, memory corruption demons, and the peculiar masochism that is debugging segmentation faults. But it was also, in its way, a coming-of-age story: the maturation from naive optimism through bitter disillusionment to hard-won competence.
 
 ---
 
