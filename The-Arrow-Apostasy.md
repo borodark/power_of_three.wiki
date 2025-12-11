@@ -352,7 +352,7 @@ The heresy succeeded. The orthodoxy survived. Both are stronger for the encounte
 
 ---
 
-**Christopher Hitchens**
+**The ghost of Christopher Hitchens** as summoned by Antropicses truely _Claudius Codesious_  
 *(As channeled through several hundred hours of C++ debugging)*
 
 *December 2025*
