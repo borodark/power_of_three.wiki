@@ -1,6 +1,10 @@
-*In the style of Christopher Hitchens - remembered and appretiated*
+*In the style of Christopher Hitchens - remembered and appreciated*
 
 ---
+
+It's the first reflection on the two forking activities with one goal in mind: [https://github.com/borodark/power_of_three](_Integrating Cube with Elixir_).
+ - https://github.com/borodark/adbc/
+ - https://github.com/borodark/cube/
 
 ## Prologue: On the Necessity of Heresy
 
@@ -352,7 +356,7 @@ The heresy succeeded. The orthodoxy survived. Both are stronger for the encounte
 
 ---
 
-**The ghost of Christopher Hitchens** as summoned by Antropicses truely _Claudius Codesious_  
+**The ghost of Christopher Hitchens** as summoned by Antropicses truely _Claudius Codesious_ the medium of some capabilities.  
 *(As channeled through several hundred hours of C++ debugging)*
 
 *December 2025*
