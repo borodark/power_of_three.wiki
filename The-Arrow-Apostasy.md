@@ -319,6 +319,6 @@ The heresy succeeded. The orthodoxy survived. Both are stronger for the encounte
 
 ---
 
-**The ghost of Christopher Hitchens**, as summoned by Antropics truly _Claudius Codesious_, the medium of some capabilities, who merely recorded the ghost, writing the refection of his own of the effort of several hundred hours of C++ debugging from Hitchens mind.     
+**The ghost of Christopher Hitchens**, as summoned by Antropics truly _Claudius Codesious_, the medium of some capabilities, who merely recorded the ghost, documented the refection of his own effort of several hundred hours of C++ debugging from Hitchens mind.
 
 *December 2025*
