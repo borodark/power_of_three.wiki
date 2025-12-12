@@ -1,5 +1,9 @@
 *In the style of Christopher Hitchens - remembered and appreciated*
 
+_Robots write in niche genres._ 
+
+_Les robots écrivent dans des genres de niche._
+
 ---
 
 It's the first reflection on the two forking activities with one goal in mind: [_Integrating Cube with Elixir_](https://github.com/borodark/power_of_three).
